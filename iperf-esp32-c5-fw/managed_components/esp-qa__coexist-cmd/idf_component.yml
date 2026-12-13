@@ -1,0 +1,14 @@
+dependencies:
+  idf: '>=5.3'
+description: Coexist Command based on esp-idf console
+files:
+  exclude:
+  - .git*
+  - .pre-commit-config.yaml
+  - .cz.toml
+  - cz_bump.sh
+  - tools/**/*
+  - tools
+  - apps/**/*
+  - apps
+version: 0.0.2

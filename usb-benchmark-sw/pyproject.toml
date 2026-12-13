@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usb-benchmark"
+version = "0.1.0"
+description = "USB CDC throughput and round-trip latency benchmark"
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5,<4"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+usb-bench = "usb_bench:main"
+usb-bench-plot = "plot_results:main"
+
+[tool.setuptools]
+py-modules = ["usb_bench", "plot_results"]

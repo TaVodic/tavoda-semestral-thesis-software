@@ -1,0 +1,74 @@
+dependencies:
+  cmd_system:
+    dependencies: []
+    source:
+      path: D:\ESP-IDF\.espressif\v6.1\esp-idf\examples\system\console\advanced\components\cmd_system
+      type: local
+    version: '*'
+  esp-qa/coexist-cmd:
+    component_hash: 71156a75746d1da3d5534b9acd45be37c293395e271f9712db197ce810555ae5
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.0.2
+  esp-qa/ping-cmd:
+    component_hash: fe97de564088c2152234a27135e04b1db0b6a1f2075a684369f4a1f537502005
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.0
+  esp-qa/wifi-cmd:
+    component_hash: ea5f761ae07395c593f66a4987262fbb6205b7a6d75d017da084efea0674f545
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.2.12
+  espressif/iperf:
+    component_hash: 9c95e1c897e9bce78a811682041a284ce22dac888fb61c3988867d5cb09b5961
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.0.3
+  espressif/iperf-cmd:
+    component_hash: ac7c2fe10545367f79c3a10d72bcd497cc0d626e6424786c1a433b3538ee0327
+    dependencies:
+    - name: espressif/iperf
+      registry_url: https://components.espressif.com
+      require: private
+      version: =1.0.3
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.3
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+direct_dependencies:
+- cmd_system
+- esp-qa/coexist-cmd
+- esp-qa/ping-cmd
+- esp-qa/wifi-cmd
+- espressif/iperf-cmd
+manifest_hash: c6fda7e06055ffe3a3e8b10ba5de41abb87879a8977975b018458cf04e939493
+target: esp32c5
+version: 3.0.0
